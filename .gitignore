@@ -1,9 +1,0 @@
-.venv/
-__pycache__/
-*.pyc
-.DS_Store
-.streamlit/secrets.toml
-data/raw/*
-!data/raw/README.md
-models/*.joblib
-results/*.csv
