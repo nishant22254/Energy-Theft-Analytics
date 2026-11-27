@@ -1,1 +1,1 @@
-# Energy-Theft-Analytics
+Place the permitted dataset CSV here for local experiments. Do not commit restricted, confidential, or personally identifiable consumer data to GitHub.

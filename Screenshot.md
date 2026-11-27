@@ -1,0 +1,1 @@
+Save genuine screenshots of the running dashboard here. Do not use fabricated metrics or mock screenshots as evidence of execution.
